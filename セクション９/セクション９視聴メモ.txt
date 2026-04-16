@@ -1,0 +1,94 @@
+CSSの詳細度
+div.box{
+    background-color: red;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: #ccc;
+}
+
+これは前者のほうが詳細度が高く反映される
+詳細度＝スタイルの優先順位を決める仕組み、セレクタの数や種別によって決まる
+これによって柔軟なCSSをかける
+
+詳細度の４要素
+４：TYPE要素セレクタ、疑似要素→優先度小
+div{
+    background-color: #0f0;
+}
+div::before{    
+}
+
+３：クラス、属性、疑似セレクタ　優先度中の下
+.box{
+    background-color: blue;
+}
+[class="box"]{
+    background-color: #0ff;
+}
+:hover{
+    background-color: #ff0;
+} 
+
+２：IDセレクタ　優先度中の上
+#box{
+    background-color: #ff0;
+}
+
+１：インラインスタイル
+<div id="box" class="box" style="background-color: #000;"></div>
+
+詳細度は重ね合わせることが可能
+background-color: #0ff !important;
+
+89
+Webページは見ている人の環境や設定によってフォントが変わる
+フォントデータ、書体
+
+フォントの指定
+font-family: serif;　明朝体
+sans-serif; ゴシック体
+font-family: "ヒラギノ角ゴシック";　
+ただし、自身のPCに入っているフォントでないと
+使えない、反映されない
+ライセンス
+
+
+90
+Wbeフォント：google fonts
+<style>
+    body {
+        font-family: "Stick", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Stick&display=swap" rel="stylesheet">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,93 @@
+129
+[] ブラケット
+const prefs =['北海道',
+'青森県',
+'岩手県',
+'宮城県'
+
+];
+document.write(prefs[1])
+配列：単一の変数名の下にデータのリストを格納する
+
+[]内に添え字、インデックスを入れて指定
+
+130
+for (let i =0; i<4; i++){
+    document.write('<br>' + prefs[i]);
+}
+
+for (let i =0; i<prefs.length; i++)
+prefs.length=prefsの長さ
+length Arrayオブジェクト
+
+
+131
+for of 構文：配列のみ使用できる構文
+//prefという変数にprefsを格納
+for(pref of prefs){
+    document.write('<br>' + pref)
+}
+
+
+prefs.forEach((pref,index)=>{
+        document.write('<br>' + pref);
+});
+ただの配列が無いときや複雑なときに使用
+
+
+132
+prefs.push('秋田県','山形県');　配列の後ろに要素を追加
+prefs.unshift('あいうえお');   配列の前に要素を追加
+prefs.pop();　　　　　　　　　　配列の後ろから要素を削除
+prefs.shift();                配列の前から要素を削除
+
+prefs.splice(1,2, 'あおもり','いわて');
+//Array.splice(挿入する添え字, 削除する個数,置き換える値);
+
+
+
+133
+
+let html = '<select name="pref" id="pref">';
+    prefs.forEach((pref,index)=>{
+    //document.write('<br>' + pref);
+    html +='<option value="' + 
+        pref +
+        '">'
+        + pref +'</option>';
+});
+html +='</select>';
+document.querySelector('.container').innerHTML = html;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

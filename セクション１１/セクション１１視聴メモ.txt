@@ -1,0 +1,27 @@
+102
+定数
+const today = new Date();
+const theDate = today.getDate();
+document.write("今日は、2025/01/"+ theDate+"です")
+
+.getDate();メゾット＝命令　日付を習得して   
+
+
+103
+const today = new Date();　オブジェクトの作成
+
+documentoオブジェクトは自動生成されている
+
+104
+document.write("今日は、"+ theYear +"/01/"+ theDate+"です")　
+※きちんと""で文字列を区切らないとエラーになる
+
+const theMonth = today.getMonth();
+数字が０から始まるためひとつ前の月になる
+
+
+
+
+
+
+

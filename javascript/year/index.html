@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>年</title>
+
+    </head>
+    <body>
+        <form action="" method="get">
+            <!-- <select name="year" id="year">
+                <option value="2025">2025年</option>
+                <option value="2026">2026年</option>
+            </select> -->
+            <script>
+                // //iという変数に０を代入
+                // let i = 0;
+                // while(i < 10){
+                //     //画面にiを表示し、<br>で改行
+                //     document.write('<br>' + i );
+                //     //iという変数を+1していく
+                //     //i = i + 1;
+                //     i++;
+                // }
+                let html = '<select name="year" id="year">';
+                const today = new Date();
+                //const thisYear = 2030;
+                const thisYear = today.getFullYear();
+                for (let i=thisYear; i<=thisYear + 10; i++){
+                    html += '<option value="' + i + '">' + i + '年</option>';
+
+                }
+                html += '</select>';
+                document.querySelector('form').innerHTML = html;
+
+            </script>
+        </form>
+    </body>
+</html>

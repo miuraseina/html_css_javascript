@@ -1,0 +1,115 @@
+35:displayプロパティ
+display: block;
+display: inline;        要素の幅までしか要素が確保されなくなる
+
+
+36:flexboxで横並び
+Destyle.cssをダウンロードし、インポート
+@import url('destyle.css');
+
+display: flex; →横並びではなく、フレキシビリティ＝柔軟性
+gap: 10px;     →要素ごとの余白の設定
+padding-right: 5px;でやるとボーダーごと余白が出てしまう
+fexboxにするとgapが使えて便利
+
+37:justify-contenプロパティで表示位置を調整
+<nav></nav>
+font-weight: bold; →太字
+lign-items: center;　→左端寄せ
+justify-content: space-between;　→間にスペースを入れ両端に寄せる
+
+
+38:リンク
+<a>→リンク
+<a href="index.html">Home</a>
+
+39:マウスカーソル
+a:hover {
+    color: #646cff;
+}
+疑似要素→コロン：をつけることによって要素が何かしたときという条件を付け足す。
+ホバー：マウスカーソルが重なったとき
+text-decoration: underline; アンダーラインが追加
+
+a:not(.logo):hover logoクラスを除外
+
+
+40:フレックスコンテナ
+
+アイテム群
+フレキシビリティ＝柔軟性
+フレックスディレクションは基本row→行に流す
+flex-direction: column;→縦に、上から下
+flex-direction: column-reverse;下から上に
+flex-direction: row-reverse;→逆順、右から左
+
+flex-wrap: wrap;　折り返し表示、上から下
+flex-wrap: wrap-reverse; 逆折り返し表示　下から上
+
+flex-flow: row wrap;
+
+41
+
+justify-content: flex-start;　左寄せ表示
+justify-content: center;　　　中央寄せ
+justify-content: flex-start;　右寄せ
+justify-content: space-between;　要素幅を均等に並べる
+justify-content: space-around;　全体幅の余白部分の半分が左右にとられる
+justify-content: space-evenly; 全体幅の余白部分が左右にとられる
+
+
+alignlign-items: stretch; 伸び縮み
+align-items: flex-start;　
+align-items: flex-end;
+align-items: baseline;　文字にそろえる
+
+
+
+42
+.box1 {
+    height: 300px;
+    order: 2;
+}
+.box2 {
+
+    order: 3;
+}
+.box3 {
+
+    order: 1;
+}
+
+order: ;　→左から並び順を変える※するのなら全体に指定しないとだめ
+
+
+flex-grow: 1; 伸びる
+flex-shrink: 0;　固定伸びない
+
+align-self: flex-start;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

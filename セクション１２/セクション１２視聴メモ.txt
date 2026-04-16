@@ -1,0 +1,87 @@
+105
+<button onclick="window.alert('クリックされました')">表示する</button>
+onclick htmlのイベント定義
+Javaではなんでもwindowがつく
+
+
+106
+アロー関数：=>が弓矢に見えるから
+<script>
+    const caution = () =>{
+        alert('クリックされました');
+    }
+</Script>
+onclick="caution()"　クリックしたときにcautionという関数を呼び出す
+
+同じになる書き方
+function caution(){
+    alert('クリックされました');
+
+}
+
+const caution = function() {
+    alert('クリックされました');
+
+}
+
+
+107
+DOM
+
+const btn = document.getElementById('open_button');
+btn.addEventListener('click', caution);
+※宣言の文字を間違えないこと
+
+ByIdを使ってElementをget
+btn.addEventListener＝Elementを聞いてくれるリスナーを追加してください
+
+108
+無名関数:１度しか使われない関数を直接定義すること
+document.getElementById('open_button').addEventListener('click', () =>{
+    alert('クリックされました') 
+
+});
+
+省略
+
+109
+要素を隠す
+document.getElementById('long_content')
+ByIdを使ってElementをget long_contentを呼び出す
+.style.display ='none';
+画面からID属性のものを消す
+('click', () =>{
+document.getElementById('long_content').style.display ='block';
+})
+クリックしたらID属性が表示される
+const longContent = 
+document.getElementById('long_content');
+longContent.style.display ='none';
+document.getElementById('open_button').addEventListener('click', () =>{
+    longContent.style.display ='block';
+
+});
+longContentにdocument.getElementById('long_content'); 
+を代入
+
+余り代入しすぎると汎用性がなくなってしまうので
+注意
+
+環境によってはCSSは使えてもJavaは使えない閲覧環境がある
+ため
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,123 @@
+68
+ress.css:リセットが強い
+normal.css：標準CSSをカスタマイズしたい
+
+69
+<action>フォームの送信
+<input type="text" id="myname" name="myname" placeholder="例：山田太郎">
+テキストフィールド：1行分のテキスト入力が可能
+ID属性：1ページに1つだけつけれる→
+NAME属性:form内での見分けをつけれる
+
+70
+button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    width: 100% ;
+    transition: background-color 0.3s ;
+
+71
+}
+<label for="myname">お名前:</label>
+
+<input type="text" id="myname" name="myname" placeholder="例：山田太郎" required>
+
+<button type="submit">送信</button>
+
+72
+<div class ="form-group">
+    <label for="email">メールアドレス<span class="required">必須</span>:</label>
+    <input type="email" id="email" name="email" placeholder="例：example@example.com" required>
+</div>
+
+個々のラベル属性にフォーカスが当たる
+
+
+73
+input[type="text"],
+input[type="email"]  
+インプットの中でもtype属性だけに対応させる
+labelタグの中に複数の項目を入れるとそれ自身がラベルになる
+
+
+74
+NAME属性は選択肢の中ですべて同じにしなければならない
+フォームで実際に送られる情報はvalue属性
+
+
+
+77
+rows="4"　行
+
+78
+method="post"
+フォームの送信の仕方を変える
+
+
+GETメゾット＝表で送信、URLの後ろに送信したものがそのままくっつく
+検索窓などでは採用
+post=裏で送信
+
+
+79
+CSSの要素セレクタ　
+input button→昔の型
+type属性
+checkbox
+color
+date　日付　datetime-local
+emaie
+file
+image
+month
+nunber  数字入力のみ
+password マスク文字
+radio　
+range 正確な値であることが重要ではない数値を入力
+    　するためのコントロール、miとmaxで範囲を指定
+reset
+serch　検索欄が作れる
+submit 送信ボタン
+tel　電話番号を検知　-がないとエラーが出る仕組み
+time
+url urlを検知、最初がhtps://htmlでないとエラー
+
+
+
+80
+ラジオボタンの注意　→一度チェックをつけるとほかの選択肢を選ばない限り、チェックを外せないこと
+なので、必ず回答しないや、その他などのダミーの項目を作ること
+
+checked属性 最初から選択肢が選んである状態にする
+checkboxのname属性はサーバによって違う
+interest[]　バックエンドプログラムPHP言語で[]が必要
+ドロップダウンもラジオボタンと一緒→ドロップダウンは選択肢が多い場合有効
+<select id="membership" name="membership" size="5" required>
+マルチプル属性 multiple で選択肢を複数選択可能
+
+テキスト　rowsで縦幅の指定
+cols="50" 横幅の指定ができるが、きほんはCSSで
+
+textarea
+
+
+88
+<input type="submit" value="送信">
+<button type="reset">リセット</button>　一括リセット
+
+
+
+
+
+
+
+
+
+
+
+

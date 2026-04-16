@@ -1,0 +1,81 @@
+124
+繰り返し構文
+//iという変数に０を代入
+let i = 0;
+//iの中身が10未満であれば
+while(i < 10){
+    //画面にiを表示し、<br>で改行
+    document.write('<br>' + i );
+    //iという変数を+1していく
+    i = i + 1;
+}
+
+宣言の内容と条件が違うとうまく表示されない
+無限ループ：条件が終了するように組まないと永遠に
+繰り返しが終わらなくなる
+
+125
+インクリメント、デクリメント
+代入演算子
+i += 1; ++インクリメント(１づつ加算、上昇)
+i -= 1; --デクリメント(1 を減算)
+i *= 1;
+i /= 1;
+
+126
+while(条件){
+    処理
+    更新処理
+}
+
+for (初期化処理;　条件;　更新処理;)
+
+
+
+127
+//日付を得る変数を宣言
+const today = new Date();
+const thisYear = today.getFullYear();
+for (let i=thisYear; i<=thisYear + 10; i++){
+    document.write('<br>' + i)
+}
+
+128
+let html = '<select name="year" id="year">';
+const today = new Date();
+//const thisYear = 2030;
+const thisYear = today.getFullYear();
+for (let i=thisYear; i<=thisYear + 10; i++){
+//htmlという準備した変数に文字列連結しながらオプションタグを作っていく
+    html += '<option value="' + i + '">' + i + '年</option>';
+}
+html += '</select>';
+//クエリーセレクタでフォームタグをinnerhtmlに代入
+document.querySelector('form').innerHTML = html;
+
+for (let i=thisYear; i>=thisYear - 100; i--)
+for (let i=thisYear; i>=thisYear - 100; i-= 2) １年おきに表示
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

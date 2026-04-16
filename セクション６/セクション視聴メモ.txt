@@ -1,0 +1,58 @@
+62装飾
+
+background: linear-gradient(45deg, #6a11cb, #2575fc);
+リニア(直線的な)グラデーション
+45deg＝45度　斜めに
+
+
+63
+門の丸み
+border-radius: 8px;
+影(左から、x軸、ぼかし、不透明度、色)
+box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+
+
+64
+トランスフォーム
+
+アニメーション
+transition: transform 1s ;
+ボタンが少し大きくなるのを一秒
+
+
+
+65
+background: linear-gradient(to right,
+ #6a11cd, #2575fc);
+
+線状にグラデ
+
+66
+
+放射状グラデ：２つ以上の色の連続的な推移が原点から放射状に広がる画像を生成
+background: radial-gradient(circle, #6a11cd, #2575fc); 
+
+扇状グラデ
+background: conic-gradient(#6a11cd, #2575fc); 
+
+
+67
+変形
+transform: scale(1.05);　広げる
+ロケート：回す
+スケール：斜めに伸ばす
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

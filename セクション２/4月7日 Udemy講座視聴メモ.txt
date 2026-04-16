@@ -1,0 +1,42 @@
+Cursor＝VScodeの派生
+
+htmlファイル
+ファイル名.拡張子
+
+ハイパーテキストマークアップランゲージ
+HTMLタグ(タグ)
+<要素名>コンテンツ</要素名>
+開始タグ終了タグ
+
+<p>paragraph</p>
+<h2>heading2</h2>
+<h3>heading3</h3>   
+<ul>unordered list</ul>
+<li>list item</li>
+
+入れ子構造
+liは親タグが必要
+
+属性""で囲む
+meta 設定
+
+範囲絵を示す必要がないものは終了タグはない
+
+CSS=Cascade(階層化) Style Sheets
+
+text-align=横位置(X軸)設定
+
+シフトキー＋タブキーでインデント    を減らす
+
+<header>ヘッダー</header>
+<footer>フッター</footer>
+
+<p>のようなタグは文字としてWebに写せない 
+    &lt;p&gt;と書くと<p>と表示される
+
+margin=0は外側の余白を打ち消す
+padding=0は内側の余白を打ち消す
+
+
+normalize.cssは自分が作るcssの前に読み込む→上書きが起こるため
+reset.cssはブラウザのデフォルトスタイルをすべて打→

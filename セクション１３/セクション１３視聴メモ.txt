@@ -1,0 +1,106 @@
+111
+document.querySelector('button').disabled = true; 
+クエリーセレクタ　メゾット　 
+.getElementById　は属性を使って要素を取得　
+すべてにIDをふるのはめんどくさい
+→document.querySelector 、指定されたセレクターまたはセレクター群に一致する、文書内の最初の Element を返します。
+.disabled = true; を持つ要素が確実に機能しないように JavaScript を使用 
+
+基本的にクエリーセレクタのほうが便利だが指定した要素が 
+複数あると、絞り切れずに適応されない場合があるため
+子孫セレクタなどを使い細かく指定
+
+
+112
+
+document.querySelector('#agree').addEventListener('change',
+    () =>{
+        
+        alert('変更されました');
+    } 
+)
+
+'#agree' CSS内でID属性を絞り込めるセレクタ
+.addEventListener('change',)　 change(値が変化したときの)イベント定義
+
+
+113
+alert(document.querySelector('#agree').checked);
+ブール値(yes,false)で返す
+
+114
+
+checkbox.addEventListener('change', () =>{
+    button.disabled = false
+})
+checkboxに変更があったら送信ボタンを押せる状態にする
+→これだとチェックがついているときという条件ではない
+
+if文
+//チェックボックスのチェックがついている時、ボタン有効
+//ついていないとき、無効
+if(checkbox.checked === true){
+    button.disabled = false    
+}
+else{
+    button.disabled = true
+}
+
+
+button.disabled = !checkbox.checked;
+= !　は逆という意味　 
+trueだったら=false,false
+だったら=true
+
+115
+比較演算子
+A===B　：等しい
+A>B     AがBより大きい
+A<B     AがBより小さい
+A>=B    AがB以上
+A<=B    AがB以下
+A!=B    等しくない
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

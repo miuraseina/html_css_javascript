@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>計算</title>
+
+    </head>
+    <body>
+        <p>いちご: 1000円</p>
+        <div>
+            <label>個数</label>
+            <select id="count">
+                <option value="0">0</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
+        </div>
+        <script>
+            const count = document.querySelector('#count')
+            const price = 10000000000;
+            count.addEventListener('change',()=>{
+                let sum = (Number(count.value) * price);
+                alert(sum.toLocaleString());
+                //alert(Number(count.value) * price);
+            });
+        </script>
+    </body>
+</html>

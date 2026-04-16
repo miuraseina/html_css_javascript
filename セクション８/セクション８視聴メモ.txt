@@ -1,0 +1,96 @@
+83
+要素セレクタ
+クラスセレクタ　クラス属性　要素.クラス名→.クラス名→
+IDセレクタ　ID続映　#title あまり使われないがjavaでよく使われる
+　ページ内の要素で一つにしか付けられない
+全称セレクタ
+
+
+84
+階層セレクタ→子孫セレクタ
+子セレクタ　直下の子だけを対象 >をつける
+<style> 
+    div > p {
+        color: red;
+    }
+</style>
+
+兄弟セレクタ　要素が隣り合っている直後の要素が対象
+後続兄弟　隣接していなくても後続していれば対象
+
+
+85
+
+属性セレクタ　クラス、ID
+属性の有無
+
+[required]{
+    background-color: red;
+}
+input[type="text"]
+input[type~="button"] 値()を含むかどうか
+    <style>
+        button[class~="button"]{
+            background-color: red;
+        }
+    </style>
+
+</head>
+<body>
+    <button class="button primary">ボタン</button>
+
+</body>
+
+前方一致 ^=
+後方一致 $=
+部分一致 *=
+
+86
+疑似クラス
+a:hover{
+    color: blue;
+}
+
+input:checked 
+input:focus フォーカスが当たっているとき
+input:empty　空の状態
+
+li:first-child{　一番目の要素に対応
+    color: red;
+}
+li:last-child{
+    color: red;
+}
+li:nth-child(2){　二番目
+    color: red;
+}
+li:nth-child(odd){　奇数番目の要素に対応
+    color: red;
+}
+
+
+87
+疑似要素
+
+要素前にコンテンツ
+p::before{
+    content: "■";
+}
+
+要素後にコンテンツ
+p::after{
+    content: "■";
+}
+最初の1文字を装飾
+p::first-letter{
+    content: "■";
+}
+
+最初の1行を装飾
+p::first-line{
+}
+
+
+
+
+

@@ -1,0 +1,68 @@
+120
+
+無名関数 とは、関数名のない関数です。　
+無名にできるのは関数式のみで、関数宣言には名前が必要です。
+
+121
+const count = document.querySelector('#count')
+count.addEventListener('change',()=>{
+    alert(count.value);
+});
+
+ここでのvalueは<option value="5">5</option>の　
+value="5"　の５であるためここを変更するとアラート表示が
+変わるため注意
+
+122
+const price = 150;
+count.addEventListener('change',()=>{
+    alert(count.value * price);});
+
++　は加算と文字列連結子の役割がある
+
+数＋数　足し算
+数＋文字列　文字列の連結
+
+※掛け算などの場合はJavaが自動で文字列を数に変換
+
+
+Number()のなかに文字列をいれると数に変換
+
+123
+let sum = (Number(count.value) * price);
+alert(sum.toLocaleString());
+
+.toLocaleString()　数字の三桁ごとに,をふる
+
+Numberというオブジェクトによって数字に変換され
+値を使うメゾットを扱える
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

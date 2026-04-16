@@ -1,0 +1,69 @@
+116
+<label>
+    年齢: <input type="number" id="age" name="age">
+</label>
+
+117
+フォームの送信のキャンセル
+document.querySelector('form').addEventListener('submit',(e) =>{
+    e.preventDefault();});
+
+preventDefault　標準のデフォルト動作
+
+118
+Number(age.value) valueを文字列ではなく数字として扱う
+if(Number(age.value)<0){
+    alert('年齢を正しく入力してください');
+    e.preventDefault();
+}
+
+119
+//age.valueが0未満、または130以上の時、
+// エラーメッセージが表示され,送信をキャンセル
+if(Number(age.value)<0 || Number(age.value)>=130){
+    alert('年齢を正しく入力してください');
+    e.preventDefault();
+}
+論理演算子
+|| または、or
+&& かつ、and
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

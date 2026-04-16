@@ -1,0 +1,173 @@
+134
+//newsの内容を宣言
+const news =[
+    'サイトを公開しました',
+    '新商品を発売しました',
+    '夏季休暇のお知らせ'
+];
+//itemという変数にnewsの中身を挿入しながら繰り返す
+for (item of news){
+    document.write('<br>' + item)
+}
+
+オブジェクトの新規作成
+const newsItem ={
+    "title":"サイトを更新しました",
+    "date":"2025-08-25",
+    "link":"news1.html"
+}
+
+"title"(プロパティ):"内容"
+
+document.write(newsItem.date);
+document.write(newsItem['title']);
+
+135
+//配列でオブジェクト指定した後、itemで１個ずつ取り出して
+itemリンクとデータ、タイトルを画面に出力
+for (let item of news){
+    document.write(
+        '<a href="' + item.link +'">' +
+        item.date + ' ' +
+        item.title + '</a><br>')
+}
+
+
+136
+for in 構文
+for (let item of news){
+    for(let key in item){
+    document.write(key +'<br>');
+    }
+}
+オブジェクトのなかにどんなプロパティがあるのかわからないときに使用
+
+
+137
+JSON：Javascript　Object Notation
+Javaのデータ形式でオブジェクトとして扱えるデータ形式
+
+async function load() {
+    const response = await fetch('news.json');
+    const json = await response.json();
+    //jsonのインデックス0のtitleを表示
+    document.write(json[0].title);
+    
+}
+load();
+
+138
+fetch関数
+
+await:非同期通信
+非同期プログラミングは、長く続く可能性のあるタスクを
+開始しても、そのタスクが完了するまで待つのではなく、
+そのタスクの実行中も他のイベントに応答できるようにする技術
+
+async function load() 関数を定義
+
+console.log(response);　開発者ツールのところにログを出力
+
+Response {type: 'basic', url: 'http://127.0.0.1:5500/javascript/news/news.json', redirected: false, status: 200, ok: true, …}
+body
+: 
+(...)
+bodyUsed
+: 
+true
+headers
+: 
+Headers {}
+ok
+: 
+true
+status
+: 
+200
+statusText
+: 
+"OK"
+type
+: 
+"basic"
+url
+: 
+"http://127.0.0.1:5500/javascript/news/news.json"
+[[Prototype]]
+: 
+Response
+
+
+console.log(json);
+
+(3) [{…}, {…}, {…}]
+0
+: 
+{title: 'サイトを更新しました', date: '2025-08-25', link: 'news1.html'}
+1
+: 
+{title: '新商品を発売しました', date: '2025-08-20', link: 'news2.html'}
+2
+: 
+{title: '夏季休暇のお知らせ', date: '2025-08-01', link: 'news3.html'}
+length
+: 
+3
+[[Prototype]]
+: 
+Array(0)
+
+139
+    let html = '<ul>';
+    for (let item of json){
+        html +='<li><a href=>"' +
+            item.link + '">' +
+            item.date + ' ' +
+            item.title + '</a></li>';
+    }
+
+html += '</ul>';
+
+document.querySelector('.container').innerHTML = html;
+
+
+140
+const response = await fetch('存在しないファイル名.json');
+404 notfound
+
+通信エラーなどのための、例外処理
+
+try{
+    例外が発生する処理
+} catch(error){
+    例外が発生したときの処理
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

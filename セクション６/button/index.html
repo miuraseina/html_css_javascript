@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ボタン</title>
+        <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+
+        <style>
+
+            .body {
+                padding: 20px;
+            }
+
+
+            .btn {
+                background-color: #ccc;
+                background: linear-gradient(45deg, #6a11cb, #2575fc);
+                padding: 15px 30px;
+                color: #fff;
+                font-size: 16px ;
+                border-radius: 8px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+                transition: transform,padding 1s ;
+            }
+
+            .btn:hover {
+                transform: scale(1.05);
+                padding: 20px;
+                background-color: #0056b3;
+            }
+        </style>
+
+    </head>
+    <body>
+        <div class="body">
+            <button class="btn">ログインする</button>
+        </div>
+    </body>
+</html>

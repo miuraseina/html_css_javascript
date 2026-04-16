@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>グラデーション</title>
+        <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+        <style>
+            .body {
+                padding: 20px;
+            }
+            .box { 
+                width: 400px;
+                height: 200px;
+                border: 1px solid #666;  
+                background: conic-gradient(#6a11cd, #2575fc); 
+                /*             
+                background: repeating-linear-gradient(45deg, #6a11cd 0, #2575fc 20%);
+                background: linear-gradient
+                (45deg, #6a11cd 20%, #2575fc 80%,#fff 80%);
+            
+                */
+            }
+
+        </style>
+    </head>
+    <body>
+        <div class="body">
+            <div class="box">box</div>
+        </div>
+    </body>
+</html>

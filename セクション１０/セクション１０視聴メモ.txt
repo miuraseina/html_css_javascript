@@ -1,0 +1,122 @@
+93
+Javascript
+<body>
+    <p>
+        120円税込金額は
+        <script>
+            document.write(120*1.1);
+        </Script>
+        円です
+    </p>
+</body>
+
+
+94
+エラーがわからないときは開発者ツールで調べる
+
+
+95
+document.write(120*1.1);　画面に120×1.1の計算結果を表示してほしいです
+document →オブジェクト＝表示する画面のこと
+.        →～の
+write    →メゾット、方法、方式
+120 * 1.1→パラメータ＝この計算式の結果を
+
+
+
+96
+コメント
+ctrlキー＋スラッシュ　コメント記号を自動的に入れてくれる
+
+97
+算術演算子
+＋、ー、＊、/ 四則演算
+％　余り　
+
+98
+
+変数
+<script>
+    let price; //変数宣言
+    price=130; //priceに130を代入
+
+</script>
+120円税込金額は
+<script>
+    ///税込み金額の計算結果を表示
+    document.write(price * 1.1);
+</Script>
+円です
+↑これだと表記が120円で固定される
+
+<p>
+    <script>
+        let price; 
+        price=120;
+
+    </script>
+    <script>
+        document.write(price)
+    </Script>
+    円の税込価格は、
+    <script>
+        ///税込み金額の計算結果を表示
+        document.write(price * 1.1);
+    </Script>
+    円です
+</p>
+        
+変数を使用する場合は宣言をしてから
+順番が大切
+
+
+
+99
+document.write('円です');　文字をいれるときは''or""で囲う
+''内の文をそのまま表示してねということ
+
+
+
+100
+
+文字列連結
+document.write(price + '円の税込価格は、');
++(文字列連結子)でつなぐ
+document.write((price * 1.1) + "円です");
+計算式がある場合は()内に入れる
+
+111
+
+定数 let price=120; 後から変更割り込みできる
+変数 const tax = 1.1; 後から変更できない。
+しようとするとエラー　Assignment to constant variable
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
